@@ -1,4 +1,3 @@
-//#define VICLIB_PATH "../viclib.h"
 #define VL_BUILD_IMPLEMENTATION
 #include "../vl_build.h"
 
@@ -9,9 +8,6 @@ int MathModInt(int x, int y) { return ((x % y) + y) % y; }
 int main(int argc, char **argv)
 {
     VL_GO_REBUILD_URSELF(argc, argv);
-
-//    printf("%d\n", MathModInt(-10, 100));
-//    return 0;
 
     size_t n;
     char *data = ReadEntireFile("bginput.txt", &n);

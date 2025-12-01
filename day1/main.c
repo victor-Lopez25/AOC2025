@@ -1,3 +1,5 @@
+// gcc main.c -o day1.exe
+// day1.exe
 #define VL_BUILD_IMPLEMENTATION
 #include "../vl_build.h"
 
